@@ -42,10 +42,10 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
         </div>
         <div className="flex items-center gap-4">
           <span className="text-slate-400 hidden md:inline">
-            Bulawayo Operations Hub | Servicing UK, EU &amp; US
+            Podlogic | Servicing UK, EU &amp; US
           </span>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/company/podlogic/"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-cyan-400 text-slate-200 transition flex items-center gap-1.5 font-semibold"

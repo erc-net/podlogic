@@ -110,7 +110,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               Follow PodLogic on our official channel:
             </p>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/company/podlogic/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs font-semibold text-cyan-400 hover:border-cyan-400 transition"
